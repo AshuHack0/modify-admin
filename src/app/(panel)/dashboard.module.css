@@ -1,0 +1,2 @@
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; margin-top: 16px; }
+.value { font-size: 30px; font-weight: 650; font-variant-numeric: tabular-nums; }

@@ -1,0 +1,11 @@
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; align-items: start; }
+.facts { display: grid; gap: 6px; margin-top: 10px; }
+.facts div { display: grid; grid-template-columns: 140px minmax(0, 1fr); }
+.facts dt { color: var(--muted); }
+.facts dd { overflow-wrap: anywhere; }
+.message { margin-top: 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.note { margin: 12px 0; }
+.body { white-space: pre-wrap; overflow-wrap: anywhere; }
+.grid form { display: grid; gap: 8px; justify-items: start; margin-top: 12px; }
+.build { margin-top: 12px; }
+.build pre { margin-top: 10px; overflow: auto; max-height: 420px; font-size: 12px; }
